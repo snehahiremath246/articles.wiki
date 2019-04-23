@@ -15,7 +15,7 @@ There are various courses offered by various organizations on Data Analytics. Th
 
 Resources
 
-EXCELR, Bangalore is one of the best institutions in providing future-ready Data Analytics courses online in India. One can learn the A-Z of Data Analytics with ease with their online courses, available at a very competitive price. Apart from training, providing worry-free classes, career guidance, and timely information about vacancies have been very well-provided by this institution.
+EXCELR, Bangalore is one of the best institutions in providing future-ready [data analytics courses](http://www.imfaceplate.com/snehahiremath246/future-ready-online-data-analytic-courses) online in India. One can learn the A-Z of Data Analytics with ease with their online courses, available at a very competitive price. Apart from training, providing worry-free classes, career guidance, and timely information about vacancies have been very well-provided by this institution.
 
 [click](https://www.google.com/maps/place/ExcelR+Solutions+-+Data+Science+Training+Course+%7C+PMP+Certification+Training+in+Bangalore/@12.9171907,77.611984,17z/data=!3m1!4b1!4m5!3m4!1s0x3bae14fa098c44b9:0xa7536cde414cfbfd!8m2!3d12.9171907!4d77.6141727) here for more information
 
