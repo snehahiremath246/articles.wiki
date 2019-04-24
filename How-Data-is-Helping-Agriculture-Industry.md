@@ -18,6 +18,6 @@ Agriculture is perhaps one of the newest industries to tap into the Data Analyti
 Resource Box
 Agriculture is one of those industries which will exist forever because, of course, we need food to live. If you want to ensure the food security of our future generation, then Data Analytics is the perfect gateway. Enroll in this [Data analytics course in Bangalore](https://www.excelr.com/data-analytics-certification-training-course-in-bangalore/) and start your journey now.  
 
-Click here for more information
+[Click](https://www.google.com/maps/place/ExcelR+Solutions+-+Data+Science+Training+Course+%7C+PMP+Certification+Training+in+Bangalore/@12.9171907,77.611984,17z/data=!3m1!4b1!4m5!3m4!1s0x3bae14fa098c44b9:0xa7536cde414cfbfd!8m2!3d12.9171907!4d77.6141727) here for more information
 
 Source URL: [ http://www.imfaceplate.com/snehahiremath246/how-data-is-helping-agriculture-industry]( http://www.imfaceplate.com/snehahiremath246/how-data-is-helping-agriculture-industry)
